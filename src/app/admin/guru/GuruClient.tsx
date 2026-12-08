@@ -309,7 +309,15 @@ export function GuruClient({ guru: initial, unitOptions, t }: { guru: G[]; unitO
     <div className="rounded-2xl bg-white shadow-sm ring-1 ring-slate-200">
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 px-4 py-3">
         <div className="min-w-0">
-          <p className="text-sm font-semibold text-slate-700">Senarai Guru</p>
+          <p className="flex flex-wrap items-center gap-2 text-sm font-semibold text-slate-700">
+            Senarai Guru
+            <span className="rounded-full bg-brand/10 px-2.5 py-0.5 text-xs font-bold text-brand ring-1 ring-brand/20" title="Jumlah keseluruhan guru">
+              Jumlah: {rows.length} guru
+            </span>
+            <span className="text-xs font-medium text-slate-500">
+              {rows.filter((g) => g.statusAktif).length} aktif · {rows.filter((g) => !g.statusAktif).length} tidak aktif
+            </span>
+          </p>
           <p className="text-xs text-slate-400">
             {lastSavedAt
               ? `Terakhir disimpan: ${lastSavedAt.toLocaleDateString("ms-MY", { day: "numeric", month: "short", year: "numeric" })}, ${lastSavedAt.toLocaleTimeString("ms-MY", { hour: "2-digit", minute: "2-digit" })}`
