@@ -22,7 +22,7 @@ function Ikon({ n, className = "h-5 w-5" }: { n: keyof typeof IKON; className?: 
 
 const CIRI: { ikon: keyof typeof IKON; tajuk: string; teks: string }[] = [
   { ikon: "markah", tajuk: "Markah PAJSK Automatik", teks: "Kehadiran, jawatan, penglibatan, pencapaian dan projek dikira terus mengikut formula PAJSK rasmi. Tiada kiraan manual." },
-  { ikon: "tukar", tajuk: "Pendaftaran & Pertukaran Unit", teks: "Pelajar daftar atau tukar Kelab, Sukan dan Badan Beruniform. Guru penasihat meluluskan, jawatan dan markah dikemas kini sendiri." },
+  { ikon: "tukar", tajuk: "Pendaftaran Unit", teks: "Pelajar daftar Kelab, Sukan dan Badan Beruniform mengikut had ahli setiap unit. Jawatan dan markah dikemas kini sendiri." },
   { ikon: "sijil", tajuk: "e-Cert & Butiran Diri", teks: "Sijil PDF rasmi dengan No. Siri unik, dijana sendiri oleh pelajar selepas aktiviti disahkan guru." },
   { ikon: "ai", tajuk: "Analitik Pintar (AI)", teks: "Tren kehadiran, status pilihan unit T6 dan ringkasan AI dengan cadangan tindakan untuk guru dan pentadbir." },
   { ikon: "qr", tajuk: "Kehadiran QR", teks: "Setiausaha buka sesi perjumpaan, ahli imbas kod QR. Markah kehadiran dikemas kini serta-merta." },
@@ -30,8 +30,8 @@ const CIRI: { ikon: keyof typeof IKON; tajuk: string; teks: string }[] = [
 ];
 
 const PERANAN = [
-  { tajuk: "Pelajar", teks: "Lihat pecahan markah PAJSK, isi pencapaian dan aktiviti luar, mohon tukar unit, dan cetak e-Cert.", band: "bg-ez-red" },
-  { tajuk: "Guru", teks: "Pantau unit seliaan, sahkan atau kuiri laporan dan pencapaian, luluskan pertukaran, dan lihat analitik.", band: "bg-ez-ink dark:bg-ez-ink-2" },
+  { tajuk: "Pelajar", teks: "Lihat pecahan markah PAJSK, isi pencapaian dan aktiviti luar, daftar unit, dan cetak e-Cert.", band: "bg-ez-red" },
+  { tajuk: "Guru", teks: "Pantau unit seliaan, sahkan atau kuiri laporan dan pencapaian, luluskan permohonan unit, dan lihat analitik.", band: "bg-ez-ink dark:bg-ez-ink-2" },
   { tajuk: "Pentadbir", teks: "Import data, tetapkan formula markah dan templat sijil, urus kohort, dan analitik seluruh sekolah.", band: "bg-ez-flame" },
 ];
 

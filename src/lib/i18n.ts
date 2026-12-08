@@ -891,7 +891,7 @@ const ms: Dict = {
       sections: [
         { h: "Dashboard", isi: ["Lihat markah PAJSK T6, gred, pecahan komponen (Kehadiran, Jawatan, Penglibatan, Pencapaian, Projek), dan carta markah."] },
         { h: "Pencapaian & Aktiviti", isi: ["Isi aktiviti peringkat kolej/aktiviti luar: nama, peringkat, tarikh, laporan ringkas + eviden.", "Aktiviti luar boleh menjana e-Cert selepas guru sahkan."] },
-        { h: "Pertukaran Unit", isi: ["Mohon tukar unit; unit dikemas kini selepas guru lulus."] },
+        { h: "Pendaftaran Unit", isi: ["Daftar satu unit bagi Sukan, Kelab/Persatuan dan Badan Beruniform melalui menu Pendaftaran Unit Kokurikulum; berkuat kuasa serta-merta selagi unit belum penuh.", "Unit tidak boleh ditukar selepas didaftar. Hubungi pentadbir jika perlu membuat perubahan.", "Unit Perkhidmatan (pilihan) didaftar dari Dashboard dan perlu kelulusan guru."] },
         { h: "e-Cert & Butiran Diri", isi: ["Jana e-Cert PDF untuk aktiviti yang diluluskan.", "Cetak Butiran Diri PDF dari dashboard."] },
         { h: "SU/NSU", isi: ["Menu Kehadiran (sesi + QR) dan Laporan (mingguan/projek) jika anda Setiausaha."] },
       ],
@@ -1437,7 +1437,7 @@ const en: Dict = {
       sections: [
         { h: "Dashboard", isi: ["View your PAJSK F6 score, grade, component breakdown (Attendance, Position, Participation, Achievement, Project), and score chart."] },
         { h: "Achievements & Activities", isi: ["Submit college-level/external activities: name, level, date, short report + evidence.", "External activities can generate an e-Cert after teacher approval."] },
-        { h: "Unit Transfer", isi: ["Apply to change unit; the unit updates after teacher approval."] },
+        { h: "Unit Registration", isi: ["Register one unit each for Sports, Clubs/Societies and Uniformed Bodies under Co-curricular Unit Registration; it takes effect immediately while the unit has places.", "Units cannot be changed after registration. Contact the administrator if a change is needed.", "Service Units (optional) are registered from the Dashboard and need teacher approval."] },
         { h: "e-Cert & Personal Details", isi: ["Generate a PDF e-Cert for approved activities.", "Print your Personal Details PDF from the dashboard."] },
         { h: "SU/NSU", isi: ["Attendance menu (session + QR) and Reports (weekly/project) if you are a Secretary."] },
       ],
